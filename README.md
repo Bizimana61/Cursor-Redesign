@@ -230,7 +230,7 @@ This project demonstrates practical application of HCI principles:
 
 **Project Team:**
 - **Chibueze Kingsley Anyachebelu** - Developer & UX Researcher
-- **Jerome Bizimana** - User Experience Designer
+- **Jerome Bizimana** - Developer & User Experience Designer
 
 Developed as part of HCI coursework focusing on needfinding, prototyping, and user testing methodologies for improving developer tools and AI-assisted programming environments.
 
